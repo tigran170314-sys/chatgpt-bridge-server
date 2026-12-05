@@ -1,0 +1,16 @@
+{
+  "name": "chatgpt-bridge-server",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Secure WebSocket and HTTP relay for ChatGPTBridge Android",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
